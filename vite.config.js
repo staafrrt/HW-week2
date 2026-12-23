@@ -7,5 +7,6 @@ export default defineConfig({
     // Remove this `apply` property to enable devtools for build as well
     apply: 'serve',
   },
+  base: '/HW-week2/',
   plugins: [vue()],
 })
