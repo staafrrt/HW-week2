@@ -58,11 +58,12 @@
     
   }
 
-    // 檢查cookie裡的token：驗證通過就直接進產品畫面，沒有token或驗證失敗則留在登入畫面
+  // 檢查cookie裡的token：驗證通過就直接進產品畫面，沒有token或驗證失敗則留在登入畫面
   const checkLogin = async () => {
+
     const token = document.cookie
       // 把cookie字串拆成陣列，然後找到hexToken=開頭的項目，再拆成=兩邊，取第二個項目
-      .split('; ')
+      .split(';')
       .find((row) => row.startsWith('hexToken='))
       // ?. 的意思是「前面有找到才繼續執行，如果沒找到就返回undefined」，這樣就不用擔心找不到hexToken=開頭的項目而報錯
       ?.split('=')[1];
